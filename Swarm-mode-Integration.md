@@ -5,7 +5,7 @@ The sheepdog volume will connected to the docker host machine as iSCSI. Therefor
 This is not a faults of `sheepdog` or `tgt`, it is a spec of general file system.
 (In order to mount by active-active, a shared-disk cluster file system like GFS2 or OCFS2 is required.)
 
-To avoid this, you need to affinity a container that needs to share a volume with a specific host.
+To avoid this, you need to set affinity for the container and fix it to a specific host.
 
 ## example:
 
