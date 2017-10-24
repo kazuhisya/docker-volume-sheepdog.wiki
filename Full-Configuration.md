@@ -11,8 +11,8 @@
 | VdiSuffix        | dvp                              | This suffix is attached when creating VDI. It is used for management. * |
 | LocalSheepSocket | /var/lib/sheepdog/sock           | The sheep daemon's socket. |
 | RemoteSheep      | false                            | Set this option to `true` when connecting to the remote sheep daemon. |
-| RemoteSheepIP    | 127.0.0.1                        | The IP when connecting to the remote sheep daemon. |
-| RemoteSheepPort  | 7000                             | The port when connecting to the remote sheep daemon. |
+| RemoteSheepIP    | N/A                              | The IP when connecting to the remote sheep daemon. (e.g. `127.0.0.1`)|
+| RemoteSheepPort  | N/A                              | The port when connecting to the remote sheep daemon. (e.g. `7000`) |
 
 \* dvp = "D"ocker "V"olume "P"lugin
 
